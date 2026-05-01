@@ -1,0 +1,181 @@
+/* ==============================
+   LOGIN / CUENTA - TECNISOLAR
+================================ */
+
+/* Contenedor principal */
+.contenedor {
+  max-width: 1050px;
+  margin: 70px auto;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  overflow: hidden;
+}
+
+/* ===== LADO IZQUIERDO ===== */
+.lado-izquierdo {
+  background: linear-gradient(135deg, #eef6ff, #f8fbff);
+  padding: 50px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.lado-izquierdo img {
+  width: 130px;
+  margin: 0 auto 20px;
+}
+
+.lado-izquierdo h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.lado-izquierdo ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.lado-izquierdo li {
+  font-size: 14px;
+  margin: 10px 0;
+  color: #444;
+}
+
+/* ===== LADO DERECHO ===== */
+.lado-derecho {
+  padding: 50px 55px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.lado-derecho h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #1d1d1d;
+}
+
+.lado-derecho h2 span {
+  color: #f2be5c;
+}
+
+/* ===== TABS (LOGIN / REGISTRO) ===== */
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.tabs button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1.5px solid #ddd;
+  background: #f7f7f7;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.tabs button:hover {
+  background: #eee;
+}
+
+.tabs .activo {
+  background: #f2be5c;
+  border-color: #f2be5c;
+  color: #000;
+  font-weight: 600;
+}
+
+/* ===== FORMULARIO ===== */
+.lado-derecho form {
+  width: 100%;
+}
+
+.lado-derecho label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #333;
+  font-weight: 600;
+}
+
+.lado-derecho input[type="email"],
+.lado-derecho input[type="password"] {
+  width: 100%;
+  padding: 16px 15px;
+  border-radius: 10px;
+  border: 1.5px solid #ccc;
+  margin-bottom: 18px;
+  font-size: 15px;
+  transition: 0.2s ease;
+  background: #fafafa;
+}
+
+.lado-derecho input:focus {
+  border-color: #2a6cff;
+  background: #fff;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(42, 108, 255, 0.12);
+}
+
+/* ===== CHECK ===== */
+.check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 18px;
+}
+
+.check input {
+  accent-color: #f2be5c;
+}
+
+/* ===== BOTÓN LOGIN ===== */
+.btn {
+  width: 100%;
+  background: #f2be5c;
+  color: #000;
+  border: none;
+  padding: 14px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn:hover {
+  background: #e6aa3d;
+  transform: translateY(-1px);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .contenedor {
+    grid-template-columns: 1fr;
+    width: 95%;
+    margin: 40px auto;
+  }
+
+  .lado-izquierdo {
+    display: none;
+  }
+
+  .lado-derecho {
+    padding: 35px 25px;
+  }
+
+  .tabs {
+    flex-direction: column;
+  }
+}

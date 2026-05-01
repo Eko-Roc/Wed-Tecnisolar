@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comprar | Tecnisolar</title>
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="header.css">
+  <link rel="stylesheet" href="formulario.css">
+  <link rel="stylesheet" href="login.css">
+  <link rel="stylesheet" href="responsive.css">
+</head>
+
+<body>
+
+ <header class="header">
+
+  <div class="header-left">
+    <div class="logo">
+      <img src="logo-tecnisolar.png" width="100" height="100" alt="logo">
+    </div>
+
+    <div class="barra-top">
+      <input type="text" id="buscador" placeholder="Buscar en la página..." onkeyup="buscarContenido()">
+
+      <button id="btnCuenta" onclick="window.location.href='login.html'">
+        Cuenta
+      </button>
+
+      <div id="usuarioBox" class="usuario-box" style="display:none;">
+        <div class="usuario-trigger" onclick="toggleMenuUsuario()">
+          👤 <span id="usuarioNombre"></span>
+          <span class="flecha">▼</span>
+        </div>
+
+        <div id="menuUsuario" class="menu-usuario">
+          <a href="#">👤 Mi perfil</a>
+          <a href="#">⚙️ Configuración</a>
+          <a href="#">🛒 Mis compras</a>
+          <hr>
+          <button onclick="cerrarSesion()">🚪 Cerrar sesión</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <div class="aviso">
+      <span>Contáctenos</span>
+      <span class="divisor">|</span>
+      <span>Tel: +57 300 123 4567</span>
+    </div>
+
+    <nav class="menu">
+      <a href="index.html">Inicio</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="productos.html">Productos</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+</header>
+
+<main>
+  <section class="formulario">
+  </section>
+</main>
+
+
+  <h2>Formulario de Compra</h2>
+
+  <form>
+    <label>Nombre completo</label>
+    <input type="text" required>
+
+    <label>Apellidos</label>
+    <input type="text" required>
+
+    <label>Número de Cédula</label>
+    <input type="text" required>
+
+    <label>Departamento</label>
+    <input type="text" required>
+
+    <label>Ciudad</label>
+    <input type="text" required>
+
+    <label>Correo electrónico</label>
+    <input type="email" required>
+
+    <label>Código postal</label>
+    <input type="text" required>
+
+    <label>Teléfono</label>
+    <input type="text" required>
+
+    <label>Producto</label>
+    <select required>
+      <option value="">Seleccione un producto</option>
+      <option>Panel Solar</option>
+      <option>Inversor</option>
+      <option>Batería Solar</option>
+    </select>
+
+    <label>Cantidad</label>
+    <input type="number" min="1" value="1" required>
+
+    <label>Dirección de envío</label>
+    <input type="text" required>
+
+    <label>Método de pago</label>
+    <select required>
+      <option value="">Seleccione un método</option>
+      <option>Tarjeta de crédito</option>
+      <option>PayPal</option>
+      <option>Transferencia bancaria</option>
+    </select>
+
+    <button type="submit">Realizar compra</button>
+  </form>
+</section>
+
+<script src="usuario.js"></script>
+ <script src="comprar.js"></script>
+
+
+</body>
+</html>
+
+

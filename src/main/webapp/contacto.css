@@ -1,0 +1,78 @@
+/* ===== Página Contacto ===== */
+.contacto-page {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 20px;
+}
+
+.contacto-page h2 {
+  text-align: center;
+  font-size: 26px;
+}
+
+.contacto-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  margin-top: 40px;
+}
+
+.form-contacto {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-contacto input,
+.form-contacto select,
+.form-contacto textarea {
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.form-contacto textarea {
+  min-height: 120px;
+  resize: none;
+}
+
+.check {
+  font-size: 13px;
+}
+
+.btn-enviar {
+  width: 90px;
+  background: #f2be5c;
+  border: none;
+  padding: 6px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.info-contacto h4 {
+  margin-bottom: 10px;
+}
+
+.info-contacto p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.mapa img {
+  width: 100%;
+  margin-top: 20px;
+  border-radius: 6px;
+}
+
+@media (max-width: 768px) {
+  .contacto-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}

@@ -1,0 +1,94 @@
+/* ===== FORMULARIO DE COMPRA ===== */
+.formulario {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 30px 40px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  border: 1px solid #eaeaea;
+}
+
+.formulario h2 {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 25px;
+  color: #1f7a4c;
+  font-weight: 700;
+}
+
+/* Grid del formulario */
+.formulario form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px 20px;
+}
+
+/* Labels */
+.formulario label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 4px;
+  display: block;
+}
+
+/* Inputs y selects */
+.formulario input,
+.formulario select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.formulario input:focus,
+.formulario select:focus {
+  border-color: #1f7a4c;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(31, 122, 76, 0.1);
+}
+
+/* Campos que ocupan toda la fila */
+.formulario input[type="email"],
+.formulario input[type="text"]:last-of-type,
+.formulario select:last-of-type {
+  grid-column: span 2;
+}
+
+/* Botón */
+.formulario button {
+  grid-column: span 2;
+  margin-top: 20px;
+  background: #f2be5c;
+  color: #000;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 30px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.formulario button:hover {
+  background: #e0a93f;
+  transform: translateY(-1px);
+}
+
+
+@media (max-width: 768px) {
+  .formulario {
+    padding: 20px;
+  }
+
+  .formulario form {
+    grid-template-columns: 1fr;
+  }
+
+  .formulario button {
+    grid-column: span 1;
+  }
+}

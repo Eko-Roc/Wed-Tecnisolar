@@ -1,0 +1,139 @@
+/* ==============================
+   CUENTA / REGISTRO - TECNISOLAR
+================================ */
+
+/* Contenedor principal */
+.contenedor {
+  max-width: 1050px;
+  margin: 70px auto;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  overflow: hidden;
+}
+
+/* ===== LADO IZQUIERDO ===== */
+.lado-izquierdo {
+  background: linear-gradient(135deg, #eef6ff, #f9fcff);
+  padding: 45px 35px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.lado-izquierdo img {
+  width: 140px;
+  margin: 0 auto 20px;
+}
+
+.lado-izquierdo h3 {
+  font-size: 19px;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.lado-izquierdo ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.lado-izquierdo li {
+  font-size: 14px;
+  margin: 9px 0;
+  color: #444;
+}
+
+/* ===== LADO DERECHO ===== */
+.lado-derecho {
+  padding: 45px 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.lado-derecho h2 {
+  font-size: 26px;
+  margin-bottom: 25px;
+  color: #1d1d1d;
+}
+
+.lado-derecho h2 span {
+  color: #f2be5c; /* color corporativo */
+}
+
+/* ===== FORMULARIO ===== */
+.lado-derecho form {
+  width: 100%;
+}
+
+.lado-derecho label {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 6px;
+  color: #333;
+  font-weight: 600;
+}
+
+.lado-derecho input[type="text"] {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  font-size: 14px;
+  transition: 0.2s ease;
+  background: #fafafa;
+}
+
+.lado-derecho input:focus {
+  border-color: #2a6cff;
+  background: #fff;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(42, 108, 255, 0.12);
+}
+
+/* ===== CHECK (ESPACIO EXTRA) ===== */
+.check {
+  height: 10px;
+}
+
+/* ===== BOTÓN ===== */
+.btn {
+  width: 100%;
+  background: #f2be5c;
+  color: #000;
+  border: none;
+  padding: 12px;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+  margin-top: 10px;
+}
+
+.btn:hover {
+  background: #e6aa3d;
+  transform: translateY(-1px);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .contenedor {
+    grid-template-columns: 1fr;
+    width: 94%;
+    margin: 40px auto;
+  }
+
+  .lado-izquierdo {
+    display: none;
+  }
+
+  .lado-derecho {
+    padding: 35px 25px;
+  }
+}

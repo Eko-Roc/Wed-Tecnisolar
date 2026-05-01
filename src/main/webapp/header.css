@@ -1,0 +1,222 @@
+/* ===== HEADER ===== */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #afb147f3;
+  padding: 10px 30px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  gap: 20px;
+  position: relative;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+/* Logo */
+.logo img {
+  border-radius: 50%;
+  padding: 5px;
+}
+
+/* Contacto */
+.aviso {
+  color: #070707;
+  font-size: 14px;
+}
+
+.divisor {
+  color: #000;
+  margin: 0 10px;
+}
+
+/* Menú */
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.menu a {
+  font-size: 20px;
+  color: #030303;
+  text-decoration: none;
+  position: relative;
+  padding: 4px 0;
+  transition: color 0.3s ease;
+}
+
+.menu a::after {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #050505;
+  transition: width 0.3s;
+}
+
+.menu a:hover::after {
+  width: 100%;
+}
+
+/* Barra búsqueda + cuenta */
+.barra-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.barra-top input {
+  padding: 7px 12px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  width: 190px;
+  font-size: 13px;
+  outline: none;
+}
+
+.barra-top input:focus {
+  border-color: #1f7a4c;
+}
+
+.barra-top button {
+  background: #f2be5c;
+  border: none;
+  padding: 7px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.barra-top button:hover {
+  background: #e0a93f;
+}
+
+
+
+
+
+
+
+
+/* Responsive header */
+@media (max-width: 900px) {
+  header {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .menu {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .barra-top {
+    order: 2;
+  }
+
+  .aviso {
+    order: 4;
+    width: 100%;
+    text-align: center;
+  }
+}
+
+
+
+/* ===== USUARIO LOGUEADO ===== */
+
+.usuario-box {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  font-size: 14px;
+  color: #000;
+}
+
+.usuario-box:hover {
+  background: #afb147f3;
+}
+
+.usuario-trigger {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  background: white;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+}
+
+/* Flecha */
+.usuario-trigger .flecha {
+  font-size: 10px;
+}
+
+
+
+
+/* ===== MENÚ DESPLEGABLE ===== */
+
+.menu-usuario {
+  position: absolute;
+  top: 110%;
+  right: 0;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  min-width: 180px;
+  display: none;
+  flex-direction: column;
+  z-index: 1000;
+  overflow: hidden;
+}
+
+.menu-usuario a {
+  display: block;
+  padding: 10px 14px;
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+
+.menu-usuario a:hover {
+  background: #f5f5f5;
+}
+
+.menu-usuario a,
+.menu-usuario button {
+  padding: 10px 14px;
+  text-decoration: none;
+  color: #333;
+  font-size: 13px;
+  border: none;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+  width: 100%;
+}
+
+.menu-usuario a:hover,
+.menu-usuario button:hover {
+  background: #f5f5f5;
+}
+.menu-usuario hr {
+  margin: 4px 0;
+  border: none;
+  border-top: 1px solid #eee;
+}
+

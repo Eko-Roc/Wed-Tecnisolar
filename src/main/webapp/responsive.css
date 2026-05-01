@@ -1,0 +1,23 @@
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .slider {
+    flex-direction: column;
+  }
+
+  .servicios {
+    flex-direction: column;
+  }
+
+  .contacto-grid,
+  .detalle-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contenedor {
+    grid-template-columns: 1fr;
+  }
+}

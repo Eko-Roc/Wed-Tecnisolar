@@ -1,0 +1,66 @@
+/* ===== Página Servicios ===== */
+.servicios-page {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.servicios-page h2 {
+  font-size: 26px;
+}
+
+.servicios-grid {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin: 40px 0;
+  flex-wrap: wrap;
+}
+
+.servicio-card {
+  max-width: 420px;
+}
+
+.servicio-card img {
+  width: 100%;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.servicio-card p {
+  font-size: 14px;
+}
+
+.cta-servicios {
+  margin: 30px 0;
+}
+
+.btn-servicio {
+  background: #f2be5c;
+  border: none;
+  padding: 10px 30px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.links-servicios {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+.links-servicios a {
+  color: #1a73e8;
+  text-decoration: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .links-servicios {
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+  }
+}

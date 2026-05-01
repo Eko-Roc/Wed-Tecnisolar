@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nosotros | Tecnisolar</title>
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="header.css">
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="responsive.css">
+  <link rel="stylesheet" href="nosotros.css">
+
+</head>
+
+<body>
+
+ <header class="header">
+
+  <div class="header-left">
+    <div class="logo">
+      <img src="logo-tecnisolar.png" width="100" height="100" alt="logo">
+    </div>
+
+    <div class="barra-top">
+      <input type="text" id="buscador" placeholder="Buscar en la página..." onkeyup="buscarContenido()">
+
+      <button id="btnCuenta" onclick="window.location.href='login.html'">
+        Cuenta
+      </button>
+
+      <div id="usuarioBox" class="usuario-box" style="display:none;">
+        <div class="usuario-trigger" onclick="toggleMenuUsuario()">
+          👤 <span id="usuarioNombre"></span>
+          <span class="flecha">▼</span>
+        </div>
+
+        <div id="menuUsuario" class="menu-usuario">
+          <a href="#">👤 Mi perfil</a>
+          <a href="#">⚙️ Configuración</a>
+          <a href="#">🛒 Mis compras</a>
+          <hr>
+          <button onclick="cerrarSesion()">🚪 Cerrar sesión</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <div class="aviso">
+      <span>Contáctenos</span>
+      <span class="divisor">|</span>
+      <span>Tel: +57 300 123 4567</span>
+    </div>
+
+    <nav class="menu">
+      <a href="index.html">Inicio</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="productos.html">Productos</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+
+</header>
+
+<main>
+  <section class="nosotros">
+    <h2>Nosotros</h2>
+
+    <div class="linea-titulo">
+      <span></span>
+    </div>
+
+    <div class="contenido-nosotros">
+      <h3>Nuestra historia</h3>
+      <p>
+        En Tecnisolar creemos que un futuro más limpio y sostenible es posible.
+        Comenzamos en 2012 como un pequeño equipo apasionado por la energía solar, instalando
+        paneles en hogares y pequeñas empresas.
+        Hoy mas de 1o años despues somos ua empresa lider en fabricasion, venta, reparacion e 
+        istalacion de soluciones solares.
+        Nuestro compromiso es ayudar a las personas y negocios a haorar energia, reducir costos 
+        y cuidar el planeta con tgecnologia confiable y accesible.
+      </p>
+
+      <h3>Nuestra misión</h3>
+      <p>
+        Llevar la energía solar a todos los rincones con productos eficientes y
+        servicios de alta calidad que impulsen un estilo de vida mas sostenible.
+      </p>
+
+      <h3>Nuestra visión</h3>
+      <p>
+        Ser una empresa confiable, innovadora y comprometida con el medio ambiente.
+      </p>
+
+      <h3>Nuestros valores</h3>
+      <ul>
+        <li><strong>Sostenibilidad:</strong> trabajamos para generar un impacto positivo en el planeta.</li>
+        <li><strong>Innovación:</strong> apostamos por la mejora continua y las nuevas tecnologias .</li>
+        <li><strong>Calidad:</strong> garantizamosrendimiento y durabilidad en cada instalacion.</li>
+        <li><strong>Compromiso:</strong> aconpañamos a nuestros clientes  en cada paso del proceso.</li>
+        <li><strong>Confianza:</strong> construimos relaciones duraderas basadas en honestidad y servicio.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<script src="usuario.js"></script>
+ <script src="nosotros.js"></script>
+
+</body>
+</html>
